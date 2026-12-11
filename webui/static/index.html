@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Day Trader</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">Day Trader <span class="muted">local</span></div>
+  <div class="mode" role="group" aria-label="Data mode">
+    <button type="button" data-mode="live">Live data</button>
+    <button type="button" data-mode="demo">Demo (TSLA, Oct 19 2026)</button>
+  </div>
+  <div class="status">
+    <span id="paper-badge" class="badge"></span>
+    <span id="market"></span>
+    <span id="clock" class="mono"></span>
+  </div>
+</header>
+
+<div id="strip" class="strip"></div>
+
+<div class="layout">
+  <nav id="nav" class="nav" aria-label="Tools"></nav>
+  <main id="main" class="main"></main>
+</div>
+
+<footer class="foot">
+  <span>Not financial advice. This page never places an order: tickets go through /trader-broker in Claude and your yes.</span>
+  <span id="workdir" class="mono muted"></span>
+</footer>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="/app.js"></script>
+</body>
+</html>
