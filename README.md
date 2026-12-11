@@ -152,6 +152,22 @@ for the 60 days to October 19 2026, the 10:15 AM opening-range scan, Yahoo's
 TSLA headlines that morning, the House Clerk's 2026 index, real PTR text and
 real XBRL facts. They reproduce every number in the example above.
 
+## The web UI
+
+Prefer clicking to typing? A local page runs the same tools and draws what
+they wrote: the scan as a table, the Time Machine as a fan chart, the order as
+a ticket with its risk verdict. Still standard-library Python, nothing to
+install.
+
+```bash
+python3 webui/server.py        # http://127.0.0.1:8765, files in ~/day-trader/trader/
+```
+
+Switch it to Demo to replay the TSLA trade above from the saved fixtures, no
+network. It never places an order: the broker tab only shows the ticket, and
+placing it still goes through `/trader-broker` and your yes. See
+[webui/README.md](webui/README.md).
+
 ## Fine print
 
 **Not financial advice.** This is software that reads public data and does
@@ -210,6 +226,7 @@ trader-broker/      SKILL.md, ticket.py, claude_desktop_config.example.json
 trader-alerts/      SKILL.md, alerts.py, alerts.example.json
 trader-analyst/     SKILL.md, facts.py, metrics.example.json
 trader-pelosi/      SKILL.md, ptr.py
+webui/              server.py, static/ (the local web UI)
 tests/              unittest suite + offline fixtures
 ```
 
